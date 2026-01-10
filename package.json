@@ -277,7 +277,7 @@
     "@storybook/addon-knobs": "^5.1.9",
     "@storybook/addon-options": "^5.1.9",
     "@storybook/addons": "^5.1.9",
-    "@storybook/react": "^5.1.9",
+    "@storybook/react": "^10.1.11",
     "@types/array-move": "^2.0.0",
     "@types/bluebird": "^3.5.25",
     "@types/chrome": "0.0.69",
@@ -330,7 +330,7 @@
     "typescript": "3.4.x",
     "typescript-plugin-styled-components": "^1.4.2",
     "url-loader": "^0.6.2",
-    "webpack": "^4.16.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^3.3.11"
   },
   "dependencies": {
